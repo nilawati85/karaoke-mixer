@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Ekstrak paket aplikasi
-        run: unzip -o karaoke-app (1).zip -d project
+        run: unzip -o karaoke-app*1*.zip -d project
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
